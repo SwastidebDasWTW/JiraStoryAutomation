@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAICAAAAEAIACoEAAAFgAAACgAAAAgAAAAQAAAAAEAIAAAAAAAABAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AA0j/wAiXf8AJWf/ACVn/wAlZ/8AJGT/AAoa/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AES7/ACVo/wAlZ/8AJWf/ACVn/wAfVf8ACBb/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAMIv8BSMn/AFr9/wBb//8AW///AFv//wBY9v8AGEL/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wApcv8AXP//AFv//wBb//8AWv7/AFr8/wA8qP8ABQ3/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/ACBa/wBa/P8AWv3/AFj3/wBV8P8AVfD/AFLo/wAWPv8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/ACZs/wBW8v8AVfD/AFXw/wBZ+f8AW///AFXs/wARMP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AJGL/AFr9/wBa/P8ALoD/ABM1/wAUOP8AEzb/AAUO/wAA
+        AP8AAAD/AAAA/wAAAf8AAAD/AAAA/wAAAP8ACRn/ABQ4/wAUOP8AFDf/ATuk/wBb//8AVfD/ABQ3/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAkYv8AWv3/AFn5/wAdUP8AAAD/AAAA/wAA
+        AP8AAAD/AAEC/wAaSP8AN5n/ADqk/wAzkP8AEjP/AAAA/wAAAP8AAAD/AAAA/wAAAP8ALn//AFz//wBV
+        7/8AFDf/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/ACRi/wBa/f8AWfr/AB1R/wAA
+        AP8AAAD/AAAA/wAAAP8ADyr/AU/d/wBEv/8AOZ//AErP/wBHxf8ABxP/AAAA/wAAAP8AAAD/AAAA/wAu
+        f/8AXP//AFXv/wAUN/8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AJGL/AFr9/wBZ
+        +v8AHVH/AAAA/wAAAP8AAAD/AAAA/wAWPf8ARL3/AA4o/wAAAP8AGkf/AEO6/wALHv8AAAD/AAAA/wAA
+        AP8AAAD/AC5//wBc//8AVe//ABQ3/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAk
+        Yv8AWv3/AFn6/wAdUf8AAAD/AAAA/wAAAP8AAAD/AAIG/wAGEv8AAQP/AAAA/wACBv8ABhL/AAED/wAA
+        AP8AAAD/AAAA/wAAAP8ALn//AFz//wBV7/8AFDf/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/ACRi/wBa/f8AWfr/AB1R/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAuf/8AXP//AFXv/wAUN/8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAgW/wAaSP8AOJv/AFv//wBZ+f8AG0z/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/ACx6/wBc//8AWPf/ACx8/wAYQv8ABAz/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AGkn/AFbz/wBa/f8AVvL/AD+x/wAKG/8AAAD/AAAA/wACBf8AChz/AAUP/wAA
+        AP8AAAD/AAAA/wAAAP8AAAH/AAcV/wAJGf8AAQL/AAAA/wAAAP8AEzX/AEjJ/wBY9/8AWv3/AFDg/wAO
+        Jv8AAAD/AAAA/wAAAP8AAAD/AAAA/wAbS/8AWvn/AFv//wBN2P8BJGT/AAIE/wAAAP8AAQT/ACt5/wBP
+        3f8AQbb/AA0l/wAAAP8AAAD/AAAA/wAWPv8ASMn/AEzW/wAgWv8AAAD/AAAA/wAFDv8BLoL/AFPp/wBc
+        //8AU+f/AA4n/wAAAP8AAAD/AAAA/wAAAP8AAAD/ABM2/wBAtP8ATtv/AFv//wBU6/8AFDj/AAAA/wAL
+        H/8AUN//AFz//wBc//8AKHD/AAAA/wAAAP8AAAD/ADib/wBd//8AXP//AEXA/wAEC/8AAAD/ASNh/wBZ
+        +v8AWvz/AErQ/wA7pv8AChz/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAQL/AAED/wAnbP8AWv7/AFn6/wAd
+        Uf8AAAD/AAcS/wBFwf8AXP//AFfz/wAdUv8AAAD/AAAA/wAAAP8AK3j/AFr8/wBb//8AOJ3/AAIE/wAA
+        AP8ALn//AFz//wBW8f8AF0H/AAED/wAAAf8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/ACNi/wBa
+        /f8AWfr/AB1R/wAAAP8AAAD/ABAt/wAse/8AH1b/AAMH/wAAAP8AAAD/AAAA/wAGEP8AJGb/ACly/wAK
+        Hf8AAAD/AAAA/wAuf/8AXP//AFXv/wAUN/8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AJGL/AFr9/wBZ+v8AHVH/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AC5//wBc//8AVe//ABQ3/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAkYv8AWv3/AFn6/wAdUf8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8ALn//AFz//wBV7/8AFDf/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/ACRi/wBa/f8AWfn/AB1Q/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAuf/8AXP//AFXv/wAUN/8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AJGL/AFr9/wBZ+v8AHlT/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AC+C/wBc//8AVe//ABQ3/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAjYf8AWv3/AFr9/wBHxv8AOZ7/ADmf/wA3
+        mv8ADyn/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAaR/8AOaD/ADmf/wA5n/8ATdf/AFv//wBV
+        8P8AFDb/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/ABhE/wBX8/8AW///AFz//wBd
+        //8AXf//AFr3/wAYQv8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/ACpz/wBe//8AXf//AF3//wBc
+        //8AXP//AE/c/wAMIf8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAwn/ACt4/wBH
+        yP8ASc3/AEnN/wBJzf8AR8b/ABM1/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AIVz/AErP/wBJ
+        zf8ASc3/AEnN/wBFwP8AIFn/AAAB/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAQL/AAUN/wAGEP8ABhD/AAYQ/wAGD/8AAgT/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAD
+        B/8ABhD/AAYQ/wAGEP8ABhD/AAQL/wAAAf8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAA
+        AP8AAAD/AAAA/wAAAP8AAAD/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+</value>
+  </data>
+</root>
